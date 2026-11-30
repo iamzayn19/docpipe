@@ -25,6 +25,10 @@ Set `DOCPIPE_PYTHON=/path/to/python` when the Python engine is installed in a vi
 - Citation-ready provenance: page numbers and bounding boxes for text blocks and table cells, with ordered reading across multi-column pages and table continuation across page breaks
 - CLI, Python API, Node API, and Ruby API
 
+## Agent skill
+
+`skills/docpipe/SKILL.md` lets Claude Code and other agents parse documents with Docpipe. Copy it to `~/.claude/skills/docpipe/` to use it.
+
 ## Python
 
 ```bash
